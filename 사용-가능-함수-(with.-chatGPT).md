@@ -8,7 +8,7 @@ gai_strerror() 함수는 네트워크 함수 중에 getaddrinfo()나 getnameinfo
 
 <br>
 
-## ---
+## 😁
 ***
 
 ## 🅀 htons 가 뭐야?
