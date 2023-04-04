@@ -60,20 +60,20 @@ epoll 함수는 이벤트 처리 모드(ET/LT)와 I/O 연산 방식(비동기/�
 - LT와 ET 둘 다 지원합니다. 또한, 이벤트 플래그를 통해 더 다양한 이벤트 모드를 지원합니다.
 
 ## kqueue()의 blocking/non-blocking
-    ```c
-    // 공통부분
-    int kq = kqueue();
+```c
+// 공통부분
+int kq = kqueue();
 
-    struct kevent kev;
-    EV_SET(&kev, fd, EVFILT_READ, EV_ADD, 0, 0, NULL);
+struct kevent kev;
+EV_SET(&kev, fd, EVFILT_READ, EV_ADD, 0, 0, NULL);
 
-    int n_events = kevent(kq, &kev, 1, NULL, 0, NULL);
-    if (n_events < 0) {
-        perror("kevent");
-        exit(1);
-    }
-    ```
-    1. blocking mode: 
+int n_events = kevent(kq, &kev, 1, NULL, 0, NULL);
+if (n_events < 0) {
+    perror("kevent");
+    exit(1);
+}
+```
+1. blocking mode: 
 
         ```c
         // 이벤트가 발생할 때까지 블록킹 대기
