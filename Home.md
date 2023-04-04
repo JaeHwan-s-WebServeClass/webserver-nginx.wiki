@@ -1,6 +1,6 @@
 Welcome to the webserver-nginx wiki!
 
-1️⃣ [Intro](https://github.com/JaeHwan-s-WebServeClass/webserver-nginx/wiki/1.-Home)
+1️⃣ [Intro](https://github.com/JaeHwan-s-WebServeClass/webserver-nginx/wiki/1.-Intro)
 
 2️⃣ [Daily ToDo & Done](https://github.com/JaeHwan-s-WebServeClass/webserver-nginx/wiki/2.-일별-진행-계획-&-결과)
 
