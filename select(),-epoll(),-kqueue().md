@@ -76,39 +76,39 @@ if (n_events < 0) {
 ```
 1. blocking mode: 
 
-        ```c
-        // 이벤트가 발생할 때까지 블록킹 대기
-        struct kevent events[10];
-        n_events = kevent(kq, NULL, 0, events, 10, NULL);
-        if (n_events < 0) {
-            perror("kevent");
-            exit(1);
-        }
+    ```c
+    // 이벤트가 발생할 때까지 블록킹 대기
+    struct kevent events[10];
+    n_events = kevent(kq, NULL, 0, events, 10, NULL);
+    if (n_events < 0) {
+        perror("kevent");
+        exit(1);
+    }
 
-        // 이벤트 처리
-        for (int i = 0; i < n_events; i++) {
-            // ...
-        }
-        ```
-        - kevent() 호출에서 NULL을 전달하면, kqueue는 이벤트가 발생할 때까지 블록킹 대기하게 됩니다.
+    // 이벤트 처리
+    for (int i = 0; i < n_events; i++) {
+        // ...
+    }
+    ```
+    - kevent() 호출에서 NULL을 전달하면, kqueue는 이벤트가 발생할 때까지 블록킹 대기하게 됩니다.
 
-    2. non-blocking mode: 
+2. non-blocking mode: 
 
-        ```c
-        // 즉시 반환되는 non-blocking 대기
-        struct kevent events[10];
-        n_events = kevent(kq, NULL, 0, events, 10, &(struct timespec){0,0});
-        if (n_events < 0) {
-            perror("kevent");
-            exit(1);
-        }
+    ```c
+    // 즉시 반환되는 non-blocking 대기
+    struct kevent events[10];
+    n_events = kevent(kq, NULL, 0, events, 10, &(struct timespec){0,0});
+    if (n_events < 0) {
+        perror("kevent");
+        exit(1);
+    }
 
-        // 이벤트 처리
-        for (int i = 0; i < n_events; i++) {
-            // ...
-        }
-        ```
+    // 이벤트 처리
+    for (int i = 0; i < n_events; i++) {
+        // ...
+    }
+    ```
 
-        - kevent() 호출에서 &(struct timespec){0,0}을 전달하면, 이벤트가 발생하지 않으면 즉시 반환되게 됩니다.
+    - kevent() 호출에서 &(struct timespec){0,0}을 전달하면, 이벤트가 발생하지 않으면 즉시 반환되게 됩니다.
 
 ***
