@@ -9,3 +9,6 @@ Welcome to the webserver-nginx wiki!
 4️⃣ [Requirements](https://github.com/JaeHwan-s-WebServeClass/webserver-nginx/wiki/4.-Requirements)
 
 5️⃣ [Allowed Functions](https://github.com/JaeHwan-s-WebServeClass/webserver-nginx/wiki/5.-Allowed-Functions)
+
+***
+
