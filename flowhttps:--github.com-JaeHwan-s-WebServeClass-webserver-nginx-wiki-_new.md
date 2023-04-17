@@ -28,7 +28,7 @@
 ### catch
 - catch 문에서 잡는 error 목록
     - server socket error
-    - clinet socket error
+    - client socket error
     - `socket()` error
     - `bind()` error
     - `accept()` error
